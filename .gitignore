@@ -55,3 +55,18 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# Segredos locais (senhas de banco ficam aqui, nunca no git)
+docker.txt
+**/appsettings.Development.json
+appsettings.*.local.json
+
+# Configuração local do Claude Code
+.claude/settings.local.json
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
